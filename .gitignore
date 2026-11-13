@@ -1,0 +1,8 @@
+*.raw
+*.op.raw
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,28 @@
+Version 4
+SymbolType CELL
+LINE Normal -32 -32 -32 32
+LINE Normal -32 32 32 0
+LINE Normal 32 0 -32 -32
+LINE Normal -28 -16 -20 -16
+LINE Normal -28 16 -20 16
+LINE Normal -24 12 -24 20
+WINDOW 0 40 -32 Left 2
+WINDOW 3 40 0 Left 2
+SYMATTR Prefix X
+SYMATTR Value LMx24B_LM2902B
+SYMATTR Description One LM324B channel; TI model order INM INP VCC VEE OUT
+PIN -32 -16 NONE 0
+PINATTR PinName In-
+PINATTR SpiceOrder 1
+PIN -32 16 NONE 0
+PINATTR PinName In+
+PINATTR SpiceOrder 2
+PIN 0 -32 NONE 0
+PINATTR PinName V+
+PINATTR SpiceOrder 3
+PIN 0 32 NONE 0
+PINATTR PinName V-
+PINATTR SpiceOrder 4
+PIN 32 0 NONE 0
+PINATTR PinName OUT
+PINATTR SpiceOrder 5

@@ -1,0 +1,22 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\12_LM324B_load_step.net
+Start Time: Thu Nov 12 18:18:29 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 6.488 seconds.
+Total iterations: 227757
+
+Files loaded:
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\12_LM324B_load_step.net
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\LMx24B_LM2902B.lib
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\sub\LTC3.lib
+

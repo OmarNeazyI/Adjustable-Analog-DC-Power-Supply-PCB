@@ -1,0 +1,28 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Omar Neazy\Downloads\Prototyping\Prototyping sims\03_Voltage_Regulation_LoadStep_5mA.net
+Start Time: Fri Oct 30 00:29:23 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=0
+Starting source stepping with srcstepmethod=1
+Source stepping failed to find operating point. Use ".options srcsteps=0" to skip all source stepping.
+Starting Gmin stepping level 2
+Gmin stepping level 2 failed to find operating point. Use".option gminsteps=0" to skip all Gmin stepping.
+Starting source stepping with srcstepmethod=1, level 2
+Starting source stepping with srcstepmethod=0, level 2
+Source stepping level 2 failed to find operating point. Use ".options srcsteps=0" to skip all source stepping.
+Pseudo Transient succeeded in finding the operating point at 1.69565 s
+Total elapsed time: 39.177 seconds.
+Total iterations: 303720
+
+Files loaded:
+C:\Users\Omar Neazy\Downloads\Prototyping\Prototyping sims\03_Voltage_Regulation_LoadStep_5mA.net
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Omar Neazy\Downloads\Prototyping\Prototyping sims\lmx24_lm2902.lib
+

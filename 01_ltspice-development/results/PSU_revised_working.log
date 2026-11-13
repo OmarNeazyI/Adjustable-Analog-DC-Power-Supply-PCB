@@ -1,0 +1,105 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\PSU_revised_working.net
+Start Time: Thu Nov 12 19:10:35 2026
+
+.step temp=0°
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 0
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step temp=27°
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step temp=70°
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 103.917 seconds.
+Total iterations: 1272283
+
+Files loaded:
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\PSU_revised_working.net
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\LMx24B_LM2902B.lib
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\TIP35C_vendor.lib
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\BD235_from_user_09.lib
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\BC547B_Philips.lib
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\sub\LTC3.lib
+
+
+Measurement: vout_light
+  step	AVG(V(Vout))	FROM	TO
+     1	12.4983617236	0.025	0.029
+     2	12.4994058609	0.025	0.029
+     3	12.497162819	0.025	0.029
+
+Measurement: iload_light
+  step	AVG(I(RLoad)+I(RSTEP))	FROM	TO
+     1	0.0999869084293	0.025	0.029
+     2	0.0999952605316	0.025	0.029
+     3	0.0999773128386	0.025	0.029
+
+Measurement: vout_apply_min
+  step	MIN(V(Vout))	FROM	TO
+     1	12.3458480835	0.03	0.035
+     2	12.3402137756	0.03	0.035
+     3	12.323102951	0.03	0.035
+
+Measurement: ishunt_apply_peak
+  step	MAX(I(RIout))	FROM	TO
+     1	0.932253718376	0.03	0.035
+     2	0.933069825172	0.03	0.035
+     3	0.959193885326	0.03	0.035
+
+Measurement: vout_heavy
+  step	AVG(V(Vout))	FROM	TO
+     1	12.4584917303	0.037	0.039
+     2	12.4595324617	0.037	0.039
+     3	12.4572954177	0.037	0.039
+
+Measurement: iload_heavy
+  step	AVG(I(RLoad)+I(RSTEP))	FROM	TO
+     1	0.896960391319	0.037	0.039
+     2	0.897035308179	0.037	0.039
+     3	0.896874241529	0.037	0.039
+
+Measurement: vout_heavy_ripple
+  step	PP(V(Vout))	FROM	TO
+     1	9.53674316406e-07	0.037	0.039
+     2	9.53674316406e-07	0.037	0.039
+     3	0	0.037	0.039
+
+Measurement: vout_release_max
+  step	MAX(V(Vout))	FROM	TO
+     1	12.6191530228	0.04	0.045
+     2	12.6454687119	0.04	0.045
+     3	12.7127027512	0.04	0.045
+
+Measurement: vout_final
+  step	AVG(V(Vout))	FROM	TO
+     1	12.4983588419	0.05	0.06
+     2	12.499402642	0.05	0.06
+     3	12.4971596069	0.05	0.06
+
+Measurement: iload_final
+  step	AVG(I(RLoad)+I(RSTEP))	FROM	TO
+     1	0.0999868828016	0.05	0.06
+     2	0.0999952338989	0.05	0.06
+     3	0.0999772893647	0.05	0.06
+
+Measurement: vout_final_ripple
+  step	PP(V(Vout))	FROM	TO
+     1	1.90734863281e-06	0.05	0.06
+     2	9.53674316406e-07	0.05	0.06
+     3	9.53674316406e-07	0.05	0.06

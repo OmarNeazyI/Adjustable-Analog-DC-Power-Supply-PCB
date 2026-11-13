@@ -1,0 +1,22 @@
+Item,Value or part,Quantity,Unit,Notes
+Quad op-amp,LM324N,1,IC,"Reference buffer, voltage regulation, current monitor and current control"
+Dual comparator,LM393,1,IC,Temperature-pot command and relay-control logic
+Power/driver transistor,BD235,2,transistors,Later physical prototype pass and driver pair
+Small-signal NPN,BC547C,2,transistors,Current clamp and relay-coil driver
+Output relay,"TIANBO, 12 V coil",1,relay,Measured coil resistance approximately 387 ohm; COM/NO used for output
+Flyback diode,1N4148,1,diode,Across relay coil
+Adjustment potentiometer,10 kohm nominal,3,pots,"Voltage, current and temperature-command controls; original two tracks measured 7.92 and 8.48 kohm, assignment not recorded"
+Fixed resistor,15 kohm,2,resistors,VSET and ISET feed resistors
+Fixed resistor,1 kohm,3,resistors,"Main transistor base-emitter resistor, op-amp/driver isolation, current-pot range shunt"
+Fixed resistor,100 ohm,1,resistor,VIMON pull-down; measured approximately 99 ohm
+Fixed resistor,4.7 kohm,1,resistor,Relay-driver base resistor
+Fixed resistor,10 kohm,10,direct positions,Individual 10 kohm positions in the documented full connection record; additional resistors are used in equivalent networks below
+Series resistor network,40 kohm equivalent,2,networks,Reference-divider upper arm and voltage-feedback upper arm; retain the documented series implementation
+Series resistor network,20 kohm equivalent,2,networks,Current-monitor gain network; implemented using series resistors
+Parallel resistor network,5 kohm equivalent,2,networks,Two 10 kohm resistors in parallel per network; thermal-pot feed and comparator pull-up
+Current shunt resistor,1 ohm,2,resistors,Parallel pair gives nominal 0.5 ohm
+Capacitor,100 nF,4,capacitors,Supply/command filtering and comparator bypass in the full connection record
+Compensation capacitor,1 nF,1,capacitor,Voltage-loop compensation
+Soft-start capacitor,10 uF,1,capacitor,"VSET to ground, added alongside the existing 100 nF"
+Test-load resistor,270 ohm / 82 ohm,1 each,alternative loads,270 ohm for early low-current bring-up; 82 ohm for the later approximately 4 V / 48 mA checkpoint
+Breadboard and wiring,"Breadboard assembly, jumpers and supply leads",1,set,Reused across the photographed build stages

@@ -1,0 +1,30 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\30_thermal_shutdown_design.net
+Start Time: Thu Nov 12 19:06:26 2026
+
+.step tsink=25
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step tsink=85
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 46.460 seconds.
+Total iterations: 929427
+
+Files loaded:
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\30_thermal_shutdown_design.net
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\LMx24B_LM2902B.lib
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\sub\LTC3.lib
+

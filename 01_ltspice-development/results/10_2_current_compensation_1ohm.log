@@ -1,0 +1,19 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\10_2_current_compensation_1ohm.net
+Start Time: Thu Nov 12 18:32:35 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.534 seconds.
+Total iterations: 40495
+
+Files loaded:
+C:\Users\Omar Neazy\Desktop\PE19\schematic-design\LTspice Schematics bring up\10_2_current_compensation_1ohm.net
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\Omar Neazy\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
