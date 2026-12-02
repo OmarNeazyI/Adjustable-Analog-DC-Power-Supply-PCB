@@ -1,12 +1,14 @@
 (footprint "D_SMA__D3"
 	(version 20260206)
 	(generator "pcbnew")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Diode SMA (DO-214AC)")
 	(tags "Diode SMA (DO-214AC)")
-	(property "Reference" "REF**"
-		(at 0 -2.6 0.0)
+	(property "Reference" "D3"
+		(at 0 -2.6 0)
 		(layer "F.SilkS")
+		(uuid "0c961699-23e6-44ce-a3d1-58ffcc547648")
 		(effects
 			(font
 				(size 1 1)
@@ -15,8 +17,9 @@
 		)
 	)
 	(property "Value" "SS34"
-		(at 0 2.6 0.0)
+		(at 0 2.6 0)
 		(layer "F.Fab")
+		(uuid "12aacc5b-4f00-497e-a095-48c46ccab46c")
 		(effects
 			(font
 				(size 1 1)
@@ -25,10 +28,11 @@
 		)
 	)
 	(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-		(at 0 0 0.0)
+		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "fffcfb0f-c23f-4462-8796-5b72b4a9b472")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -37,10 +41,11 @@
 		)
 	)
 	(property "Description" "40V 3A Schottky Diode, SMA"
-		(at 0 0 0.0)
+		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "8d65ee48-301f-4d56-a451-7942645b0d1b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -49,12 +54,8 @@
 		)
 	)
 	(property ki_fp_filters "D*SMA*")
-	(units
-		(unit
-			(name "A")
-			(pins "1" "2")
-		)
-	)
+	(sheetname "/")
+	(sheetfile "Practical_Electronics_PSU.kicad_sch")
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -65,6 +66,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "6336b93f-b5b2-407e-bd4a-2afd90d9855a")
 	)
 	(fp_line
 		(start -3.51 -1.65)
@@ -74,6 +76,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "efc38fd9-265f-4daa-9ae1-757397fdc549")
 	)
 	(fp_line
 		(start -3.51 1.65)
@@ -83,6 +86,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "fbefa2b9-aa60-4fec-85c4-a941707134c0")
 	)
 	(fp_line
 		(start -3.5 -1.75)
@@ -92,6 +96,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
+		(uuid "a05a1634-66da-4491-9fa9-43952cf40977")
 	)
 	(fp_line
 		(start -3.5 1.75)
@@ -101,6 +106,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
+		(uuid "0d711ef6-02eb-4166-a113-23e6c1b97a55")
 	)
 	(fp_line
 		(start 3.5 -1.75)
@@ -110,6 +116,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
+		(uuid "4e971196-d9aa-45cb-9c43-0bfb5d2082cf")
 	)
 	(fp_line
 		(start 3.5 1.75)
@@ -119,6 +126,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
+		(uuid "90f1579d-5483-4771-833c-3275badafa37")
 	)
 	(fp_line
 		(start -2.3 1.5)
@@ -128,6 +136,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "984d108d-8fea-4d8c-91e3-13dcc55955ad")
 	)
 	(fp_line
 		(start -0.64944 -0.79908)
@@ -137,6 +146,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "d650686a-b16d-4954-a295-81947413019d")
 	)
 	(fp_line
 		(start -0.64944 0.00102)
@@ -146,6 +156,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "5087443b-e088-460b-bb81-565379c2eda4")
 	)
 	(fp_line
 		(start -0.64944 0.00102)
@@ -155,6 +166,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "87d418d2-9347-4504-99b1-2e398bc3cd31")
 	)
 	(fp_line
 		(start -0.64944 0.00102)
@@ -164,6 +176,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "aa8fbce2-59ca-4d31-9349-5937119d1194")
 	)
 	(fp_line
 		(start 0.50118 0.00102)
@@ -173,6 +186,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "1c0d2c09-a377-4843-a8d7-81d1262314de")
 	)
 	(fp_line
 		(start 0.50118 0.75032)
@@ -182,6 +196,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "9365d7df-322b-4321-8413-c43a8ffcee1d")
 	)
 	(fp_line
 		(start 2.3 -1.5)
@@ -191,6 +206,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "ffd0076a-f645-4523-8a8c-661c2e3bd60b")
 	)
 	(fp_line
 		(start 2.3 -1.5)
@@ -200,6 +216,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "3ae4cb3f-6a09-4f23-a5fe-de89cfcc4e47")
 	)
 	(fp_line
 		(start 2.3 1.5)
@@ -209,10 +226,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "ab5d572c-3d27-42ce-8a7b-074f3c8676e0")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -2.5 0.0)
+		(at 0 -2.5 0)
 		(layer "F.Fab")
+		(uuid "61187d16-d7ae-463b-89fa-4279cc448d6f")
 		(effects
 			(font
 				(size 1 1)
@@ -221,16 +240,18 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -2 0 0)
+		(at -2 0)
 		(size 2.5 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1388888889)
+		(uuid "3124b24e-29f0-4551-b7a7-2680afa00861")
 	)
 	(pad "2" smd roundrect
-		(at 2 0 0)
+		(at 2 0)
 		(size 2.5 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1388888889)
+		(uuid "8ba1c827-157b-40c8-9df0-56e3428ad0ef")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"

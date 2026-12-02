@@ -1,16 +1,18 @@
-# Main schematic design
+# Final schematic for the ordered rev2 PCB
 
 I transferred the regulator development into a complete KiCad schematic, adding the USB-C PD input, supply supervision, temperature control and relay output stage. The drawing is organized by function so the power path and control signals can be followed separately.
 
-<p align="center"><strong>KiCad power supply schematic with functional blocks</strong></p>
+The ordered AISLER board is PCB rev2. Its matching schematic carries the title-block revision `4 - AISLER / RN1`.
+
+<p align="center"><strong>Final KiCad schematic with TP1 through TP13</strong></p>
 
 <p align="center">
   <img src="figures/main-schematic.png" alt="KiCad power supply schematic with functional blocks" width="760">
 </p>
 
-<p align="center"><a href="figures/main-schematic.png">View the full-resolution schematic</a></p>
+<p align="center"><a href="kicad-files/PE_19_AnalogPSU_Draft2_Schematic.pdf">Download the final schematic PDF</a></p>
 
-[KiCad schematic and local libraries](kicad-files/) · [Provisional BOM](BOM_provisional.csv) · [Main-circuit datasheets](../datasheets/main-circuit/README.md)
+[KiCad schematic and local libraries](kicad-files/) · [Final parts list](../05_pcb-hardware/Fabrication%20Files/README.md) · [Main-circuit datasheets](../datasheets/main-circuit/README.md)
 
 ## Power input and USB-C PD
 
@@ -61,6 +63,28 @@ I replaced the four individual current-measurement resistors with RN1, a RES31A2
 
 Keeping feedback on VREG lets the regulator operate while the relay disconnects VOUT. This is the physical implementation of the output-isolation arrangement examined in LTspice.
 
+## PCB test points
+
+The final schematic shows the 13 test pads on the [rev2 PCB layout](../04_pcb-design/README.md).
+
+| Pad | Signal |
+|---|---|
+| TP1 | VIN, PD-switched input to the regulator |
+| TP2 | GND_VIN |
+| TP3 | VREF, 2.5 V reference |
+| TP4 | VSET, voltage setpoint |
+| TP5 | ISET, current-limit setpoint |
+| TP6 | IMON, current-monitor signal |
+| TP7 | VREG, regulated node before the relay |
+| TP8 | VOUT, output after the relay |
+| TP9 | RELAY_GATE, relay driver control |
+| TP10 | TEMP, thermistor circuit signal |
+| TP11 | GND_IMON |
+| TP12 | GND_VREG |
+| TP13 | GND_VOUT |
+
+The four named ground pads connect to the common GND net.
+
 ## Corrections during schematic development
 
 | Issue | Change |
@@ -73,4 +97,4 @@ Keeping feedback on VREG lets the regulator operate while the relay disconnects 
 
 ## Files
 
-Open `kicad-files/Practical_Electronics_PSU.kicad_pro` for the schematic project. The local symbol and footprint libraries are included. The complete routed project is in [PCB design](../04_pcb-design/kicad-files/).
+Open [Practical_Electronics_PSU.kicad_pro](kicad-files/Practical_Electronics_PSU.kicad_pro) for the schematic project. The local symbol and footprint libraries are included. The combined schematic and routed board are in the [Draft 2 PCB project](../04_pcb-design/kicad-files/).

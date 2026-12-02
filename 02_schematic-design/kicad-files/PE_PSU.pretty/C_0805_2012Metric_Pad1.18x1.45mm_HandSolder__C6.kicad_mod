@@ -1,12 +1,14 @@
 (footprint "C_0805_2012Metric_Pad1.18x1.45mm_HandSolder__C6"
 	(version 20260206)
 	(generator "pcbnew")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 	(tags "capacitor handsolder")
-	(property "Reference" "REF**"
-		(at 0.2 -1.8 90.0)
+	(property "Reference" "C6"
+		(at 0.2 -1.8 90)
 		(layer "F.SilkS")
+		(uuid "8d238d25-d69f-4c0f-b85d-8c3feb2b69e5")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -15,8 +17,9 @@
 		)
 	)
 	(property "Value" "100p"
-		(at 0 1.68 180.0)
+		(at 0 1.68 180)
 		(layer "F.Fab")
+		(uuid "ac82b45f-cd2c-45d8-97a3-9775129ca63c")
 		(effects
 			(font
 				(size 1 1)
@@ -25,9 +28,10 @@
 		)
 	)
 	(property "Datasheet" ""
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "a703966f-0e95-4e45-9478-32244613aa23")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35,9 +39,10 @@
 		)
 	)
 	(property "Description" "Unpolarized capacitor"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "f35b1fa1-adfe-4919-86d7-0c498f60ec3b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,9 +50,10 @@
 		)
 	)
 	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
+		(uuid "83f384fe-a07a-4548-8c0d-07911fdf6abf")
 		(effects
 			(font
 				(size 1 1)
@@ -56,23 +62,10 @@
 		)
 	)
 	(property ki_fp_filters "C_*")
-	(units
-		(unit
-			(name "A")
-			(pins "1" "2")
-		)
-	)
+	(sheetname "/")
+	(sheetfile "Practical_Electronics_PSU.kicad_sch")
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_line
-		(start -0.261252 0.735)
-		(end 0.261252 0.735)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
 	(fp_line
 		(start -0.261252 -0.735)
 		(end 0.261252 -0.735)
@@ -81,6 +74,17 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "e5c188fc-77c8-4c94-a061-551b9444c86e")
+	)
+	(fp_line
+		(start -0.261252 0.735)
+		(end 0.261252 0.735)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc3235c5-6272-43bb-a4af-7475548e024a")
 	)
 	(fp_rect
 		(start -1.88 -0.98)
@@ -91,6 +95,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
+		(uuid "37de6725-ff88-4311-b16e-29a77fd0ba17")
 	)
 	(fp_rect
 		(start -1 -0.625)
@@ -101,10 +106,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
+		(uuid "dc689635-9184-41d2-b755-568f13c1537c")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.Fab")
+		(uuid "8ffaaa90-213b-4e39-a392-3f9f045548b9")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -113,16 +120,18 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -1.0375 0 360.0)
+		(at -1.0375 0)
 		(size 1.175 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.212766)
+		(uuid "e6ed2f58-af83-4835-8ca3-35ecb9bc5aa8")
 	)
 	(pad "2" smd roundrect
-		(at 1.0375 0 360.0)
+		(at 1.0375 0)
 		(size 1.175 1.45)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.212766)
+		(uuid "45934dd2-5c2e-4404-90d3-41faa59fee9d")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"

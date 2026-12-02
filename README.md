@@ -4,6 +4,8 @@ I designed an adjustable analog linear power supply for Practical Electronics at
 
 The supply combines adjustable voltage regulation, adjustable current limiting, a transistor pass stage and relay-controlled output isolation. The main circuit uses USB-C Power Delivery for its input and includes temperature monitoring and supply supervision.
 
+**Final board status:** I ordered the Draft 2 rev2 bare PCB from AISLER. The [matching schematic](02_schematic-design/README.md), [PCB layout](04_pcb-design/README.md), and [fabrication files and final parts list](05_pcb-hardware/Fabrication%20Files/README.md) document that order. Assembly and bench testing are pending.
+
 ## Technical specifications
 
 | Parameter | Main design |
@@ -45,61 +47,61 @@ The supply combines adjustable voltage regulation, adjustable current limiting, 
 
 <p align="center"><em>I developed the main regulator through block-by-block simulation, then examined load changes, current clamping, startup connection and temperature-dependent response.</em></p>
 
-<h3 align="center">KiCad schematic</h3>
+<h3 align="center">Final schematic for the ordered rev2 PCB</h3>
 
 <p align="center">
   <img src="02_schematic-design/figures/main-schematic.png" alt="Main KiCad schematic organized into functional blocks" width="760">
 </p>
 
-<p align="center"><em>The full schematic combines the USB-C PD input, precision reference, analog regulator, current measurement, protection logic and output relay in clearly separated functional blocks.</em></p>
+<p align="center"><em>The final schematic combines the USB-C PD input, analog regulator and protection circuits with TP1 through TP13 for bench measurements.</em></p>
 
 <p align="center"><a href="02_schematic-design/kicad-files/PE_19_AnalogPSU_Draft2_Schematic.pdf">Download the schematic PDF</a></p>
 
-<h3 align="center">PCB layout</h3>
+<h3 align="center">Final ordered rev2 PCB layout</h3>
 
 <p align="center">
   <img src="04_pcb-design/figures/pcb-layout.png" alt="Two-layer analog power supply PCB layout" width="760">
 </p>
 
-<p align="center"><em>I designed the two-layer board around the power path, Kelvin current sensing, a matched resistor network and local analog routing, with accessible connections for the controls, sensor and output.</em></p>
+<p align="center"><em>The ordered board includes 13 labeled test pads, the Minion on the top silkscreen and accessible connections for the controls, sensor and output.</em></p>
 
-<h3 align="center">3D board preview</h3>
-
-<p align="center">
-  <a href="04_pcb-design/figures/pcb-3d-angled.png"><img src="04_pcb-design/figures/pcb-3d-angled.png" alt="Angled KiCad 3D preview of the power supply PCB" width="760"></a>
-</p>
-
-<p align="center"><strong>Top KiCad 3D preview of the power supply PCB</strong></p>
+<h3 align="center">3D views of the ordered rev2 bare PCB</h3>
 
 <p align="center">
-  <a href="04_pcb-design/figures/pcb-3d-top.png"><img src="04_pcb-design/figures/pcb-3d-top.png" alt="Top KiCad 3D preview of the power supply PCB" width="760"></a>
+  <a href="04_pcb-design/figures/pcb-3d-angled.png"><img src="04_pcb-design/figures/pcb-3d-angled.png" alt="Angled KiCad render of the ordered rev2 bare PCB" width="760"></a>
 </p>
 
-<p align="center"><em>The 3D views show the component arrangement, connectors and through-hole power devices before fabrication.</em></p>
+<p align="center"><strong>Top view of the ordered rev2 bare PCB</strong></p>
+
+<p align="center">
+  <a href="04_pcb-design/figures/pcb-3d-top.png"><img src="04_pcb-design/figures/pcb-3d-top.png" alt="Top KiCad render of the ordered rev2 bare PCB" width="760"></a>
+</p>
+
+<p align="center"><em>KiCad renders of the board submitted for fabrication, showing its footprints, test pads and silkscreen.</em></p>
 
 ## Detailed documentation
 
 | Chapter | Contents |
 |---|---|
 | [LTspice development](01_ltspice-development/README.md) | Reference bring-up, voltage/current loops, debugging comparisons, startup and thermal control |
-| [Schematic design](02_schematic-design/README.md) | Functional blocks, component choices and protection circuits |
+| [Schematic design](02_schematic-design/README.md) | Final schematic PDF, editable project and test-point map |
 | [Breadboard prototype](03_breadboard-prototype/README.md) | Specifications, BOM, build progression, measurements and prototype simulations |
-| [PCB design](04_pcb-design/README.md) | Placement, routing, current sensing and fabrication details |
-| [PCB hardware bring-up](05_pcb-hardware/) | Reserved for the physical board build |
+| [PCB design](04_pcb-design/README.md) | Ordered rev2 KiCad project, layout and 3D views |
+| [PCB hardware](05_pcb-hardware/README.md) | Submitted Gerbers and drill files, final BOM and build status |
 | [Datasheets](datasheets/README.md) | Prototype and main-circuit component references |
 
 ## Next stage
 
-I plan to order the PCB, assemble it and test the completed supply. I will add assembly photos, bring-up measurements and hardware results to `05_pcb-hardware/` as the build progresses.
+I will assemble the board after it arrives and add photos and measurements to [PCB hardware](05_pcb-hardware/README.md).
 
-## Provisional main-circuit BOM
+## Final parts list
 
-The provisional BOM below follows the main KiCad schematic. RN1 is one physical resistor-network component. Final ordering codes and assembly hardware will be completed when I order the board.
+The [final rev2 BOM and supplier sheets](05_pcb-hardware/Fabrication%20Files/README.md) cover one build, including the board components and off-board controls.
 
-[Download the full BOM](02_schematic-design/BOM_provisional.csv).
+The [provisional design BOM](02_schematic-design/BOM_provisional.csv) records the earlier part selections.
 
 <details>
-<summary>View component tables</summary>
+<summary>View historical provisional component tables</summary>
 
 ### Semiconductors and resistor network
 

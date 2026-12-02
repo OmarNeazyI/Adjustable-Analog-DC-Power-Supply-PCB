@@ -1,28 +1,30 @@
-# Two-layer PCB design
+# Final ordered rev2 PCB design
 
-I designed a 114.6 × 80 mm, two-layer board to combine the USB-C PD input, analog regulator, current sensing, protection logic and output relay. The board uses nominal 1.6 mm thickness and 35 µm copper.
+I designed a 114.6 × 80 mm, two-layer board to combine the USB-C PD input, analog regulator, current sensing, protection logic and output relay. I ordered this Draft 2 rev2 bare board from AISLER. The board uses nominal 1.6 mm thickness and 35 µm copper.
 
-<p align="center"><strong>Current analog power supply PCB layout</strong></p>
-
-<p align="center">
-  <img src="figures/pcb-layout.png" alt="Current analog power supply PCB layout" width="760">
-</p>
-
-[Complete KiCad project](kicad-files/) · [Main schematic](../02_schematic-design/README.md) · [Provisional BOM](../02_schematic-design/BOM_provisional.csv)
-
-<h2 align="center">3D board views</h2>
+<p align="center"><strong>Final rev2 PCB layout</strong></p>
 
 <p align="center">
-  <a href="figures/pcb-3d-angled.png"><img src="figures/pcb-3d-angled.png" alt="Angled KiCad 3D preview of the power supply PCB" width="760"></a>
+  <img src="figures/pcb-layout.png" alt="Final rev2 analog power supply PCB layout" width="760">
 </p>
 
-<p align="center"><strong>Top KiCad 3D preview of the power supply PCB</strong></p>
+The final top silkscreen includes the Minion artwork and labels for the 13 test pads. The [schematic test-point table](../02_schematic-design/README.md#pcb-test-points) maps each PCB label to its reference.
+
+[Complete KiCad project](kicad-files/) · [Final schematic](../02_schematic-design/README.md) · [Final fabrication files and parts list](../05_pcb-hardware/Fabrication%20Files/README.md)
+
+<h2 align="center">3D views of the ordered rev2 bare PCB</h2>
 
 <p align="center">
-  <a href="figures/pcb-3d-top.png"><img src="figures/pcb-3d-top.png" alt="Top KiCad 3D preview of the power supply PCB" width="760"></a>
+  <a href="figures/pcb-3d-angled.png"><img src="figures/pcb-3d-angled.png" alt="Angled KiCad render of the ordered rev2 bare PCB" width="760"></a>
 </p>
 
-<p align="center"><em>The 3D views show the component arrangement, terminal blocks and through-hole power devices before fabrication.</em></p>
+<p align="center"><strong>Top view of the ordered rev2 bare PCB</strong></p>
+
+<p align="center">
+  <a href="figures/pcb-3d-top.png"><img src="figures/pcb-3d-top.png" alt="Top KiCad render of the ordered rev2 bare PCB" width="760"></a>
+</p>
+
+<p align="center"><em>The KiCad renders show the footprints, labeled test pads and top silkscreen on the bare board submitted for fabrication.</em></p>
 
 ## Placement and the power path
 
@@ -46,13 +48,13 @@ Feedback is taken at VREG before the relay, allowing the voltage loop to operate
 
 | Item | Layout choice |
 |---|---|
-| Q1 / Q2 | Through-hole TIP35C and BD235 packages |
+| Q1 / Q2 | Through-hole TIP35C with 1.85 mm drills and BD235 |
 | Q3 / Q5 | BC547B footprints with wider formed-lead spacing |
 | U6 | TPS25730 footprint with separate GND and PD_DRAIN connections |
 | USB input | GCT USB4105 receptacle with shell-slot geometry |
-| Vias | 0.85 mm diameter, 0.30 mm nominal drill; 98 on the board |
+| Vias | 100 on the board |
 | Fuse | Replaceable 5 × 20 mm fuse holder |
-| Libraries | Project-local symbols and 82 local footprint files |
+| Libraries | Project-local symbols and 84 local footprint files |
 
 During layout I adjusted the via dimensions, U6 copper clearances, USB shell slots and silkscreen text for the fabrication constraints. CC1 and CC2 were routed as separate configuration signals.
 
@@ -68,6 +70,6 @@ The through-hole power package and offboard NTC connection support heatsink moun
 
 ## Opening the board
 
-Open `kicad-files/Practical_Electronics_PSU.kicad_pro` in KiCad 10. Keep `PE_PSU.kicad_sym`, `PE_PSU.pretty`, `sym-lib-table` and `fp-lib-table` with the project so the local libraries resolve.
+Open [Practical_Electronics_PSU_Draft2.kicad_pro](kicad-files/Practical_Electronics_PSU_Draft2.kicad_pro) in KiCad 10. Keep the `Libraries/` directory, `sym-lib-table` and `fp-lib-table` with the project so the local libraries resolve.
 
-I will add board-order details, assembly photographs and measured results to [PCB hardware bring-up](../05_pcb-hardware/) after fabrication.
+The [PCB hardware chapter](../05_pcb-hardware/README.md) contains the manufacturing files and one-unit parts list for the board submitted to AISLER.

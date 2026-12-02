@@ -12,6 +12,252 @@
 		(comment 1 "34420")
 	)
 	(lib_symbols
+		(symbol "PE_PSU:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PE_PSU:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PE_PSU:1N4148_Diode"
 			(pin_numbers
 				(hide yes)
@@ -8069,6 +8315,12 @@
 		(uuid "1436bd67-dff0-494e-a169-9f1d72178ac6")
 	)
 	(junction
+		(at 514.35 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14d2db69-1b0c-4aab-80c3-2ed7a6532bc4")
+	)
+	(junction
 		(at 289.56 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8103,6 +8355,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "214cd469-70f2-4a46-8315-f9bcb65db84b")
+	)
+	(junction
+		(at 264.16 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27ced038-ec3b-40ae-8589-eccd7932d404")
 	)
 	(junction
 		(at 375.92 238.76)
@@ -8177,6 +8435,12 @@
 		(uuid "4149c76d-21af-4074-b014-09b8706295b0")
 	)
 	(junction
+		(at 264.16 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42a49307-a539-46d1-baa0-bb8b591b9cea")
+	)
+	(junction
 		(at 325.12 254)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8187,6 +8451,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4860b85c-8fe2-4591-b303-05b40bd82467")
+	)
+	(junction
+		(at 121.92 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "512bc141-aab1-4916-9b2c-c223c8736cc6")
 	)
 	(junction
 		(at 44.45 267.97)
@@ -8205,6 +8475,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68f7d228-be7f-45a3-a9f2-a699ec91c354")
+	)
+	(junction
+		(at 77.47 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69ba586d-b5e2-4f37-bb21-fe8f69d9d020")
 	)
 	(junction
 		(at 520.7 240.03)
@@ -8237,6 +8513,12 @@
 		(uuid "78b39d6a-b1bb-4ee0-b222-c6f917a59a12")
 	)
 	(junction
+		(at 109.22 295.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81f93254-b068-4b9a-853e-45e67fd28d52")
+	)
+	(junction
 		(at 472.44 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8259,6 +8541,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97ba6d60-2692-4000-ad7e-ba0874d5da00")
+	)
+	(junction
+		(at 514.35 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97cdfd2a-f152-48fe-9963-c05326f9fbc3")
 	)
 	(junction
 		(at 223.52 323.85)
@@ -8289,6 +8577,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4037426-64be-45d9-8c75-eed69560d166")
+	)
+	(junction
+		(at 246.38 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5bfd887-5772-4311-a933-7f3d07eebbd3")
 	)
 	(junction
 		(at 50.8 173.99)
@@ -8369,6 +8663,12 @@
 		(uuid "bc5cda8a-195f-45d5-98b7-d9bc55360d9b")
 	)
 	(junction
+		(at 438.15 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2caf170-829e-4b26-b591-a564db723042")
+	)
+	(junction
 		(at 57.15 259.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8399,6 +8699,12 @@
 		(uuid "d53f9972-ae16-4968-9b78-7e33fd924ca1")
 	)
 	(junction
+		(at 246.38 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5df6aa6-b83c-456f-bac5-d4e1c8b95575")
+	)
+	(junction
 		(at 292.1 330.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8421,6 +8727,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df04adf9-4703-4ce6-8e64-301acc74bc37")
+	)
+	(junction
+		(at 50.8 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3de53f8-6d6f-47a7-b750-c124cbedd861")
 	)
 	(junction
 		(at 558.8 256.54)
@@ -8493,6 +8805,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe10c045-e6d6-4e12-b1cf-f2493ea7f3f9")
+	)
+	(junction
+		(at 393.7 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe1ed4e5-7c72-4eae-af71-a1d45998cc74")
 	)
 	(junction
 		(at 97.79 269.24)
@@ -8668,6 +8986,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 177.8) (xy 50.8 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0efc3cfa-8d9a-4ca7-bf50-a197dffbbfbd")
+	)
+	(wire
+		(pts
 			(xy 340.36 154.94) (xy 342.9 154.94)
 		)
 		(stroke
@@ -8748,6 +9076,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 185.42) (xy 121.92 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1239e348-dcf6-499e-a20b-50d5d535256f")
+	)
+	(wire
+		(pts
 			(xy 486.41 267.97) (xy 486.41 276.86)
 		)
 		(stroke
@@ -8808,6 +9146,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 128.27) (xy 246.38 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "155d0a2c-eed3-4685-ab37-1b88b0429651")
+	)
+	(wire
+		(pts
 			(xy 267.97 256.54) (xy 264.16 256.54)
 		)
 		(stroke
@@ -8845,6 +9193,16 @@
 			(type default)
 		)
 		(uuid "1725d2c8-c4b4-4502-9499-427b23e03bf3")
+	)
+	(wire
+		(pts
+			(xy 77.47 187.96) (xy 77.47 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17915227-a662-4b8a-8d0b-d98ad32f51b0")
 	)
 	(wire
 		(pts
@@ -8935,6 +9293,16 @@
 			(type default)
 		)
 		(uuid "1ce1c8fb-cb92-45dc-a2f8-5901ddf1d343")
+	)
+	(wire
+		(pts
+			(xy 121.92 185.42) (xy 116.84 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d2f40ac-fd3b-4c15-ab11-91cc94e81f32")
 	)
 	(wire
 		(pts
@@ -9138,7 +9506,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 184.15) (xy 81.28 184.15)
+			(xy 72.39 184.15) (xy 77.47 184.15)
 		)
 		(stroke
 			(width 0.3048)
@@ -9258,6 +9626,26 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 269.24) (xy 264.16 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335e8ade-0632-42d1-b3a2-2eec48c2d340")
+	)
+	(wire
+		(pts
+			(xy 77.47 184.15) (xy 85.09 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3391c0b7-c65f-4824-8b60-de671f1d3949")
+	)
+	(wire
+		(pts
 			(xy 316.23 241.3) (xy 325.12 241.3)
 		)
 		(stroke
@@ -9285,6 +9673,16 @@
 			(type default)
 		)
 		(uuid "352bd9d4-ddd3-4a84-978f-37a86fa93b01")
+	)
+	(wire
+		(pts
+			(xy 246.38 120.65) (xy 231.14 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "356fe7cc-d4e7-4c91-9862-14a477e96e6b")
 	)
 	(wire
 		(pts
@@ -9528,7 +9926,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 267.97) (xy 264.16 271.78)
+			(xy 264.16 267.97) (xy 264.16 269.24)
 		)
 		(stroke
 			(width 0)
@@ -9615,6 +10013,16 @@
 			(type default)
 		)
 		(uuid "4a417316-55c7-4c82-ae4c-7f8d39b68cdb")
+	)
+	(wire
+		(pts
+			(xy 77.47 184.15) (xy 85.09 184.15)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "4b897943-9605-4e5a-ace6-d0a7582bc5cc")
 	)
 	(wire
 		(pts
@@ -9715,6 +10123,26 @@
 			(type default)
 		)
 		(uuid "540964b8-2744-46e8-a970-25461c4841f0")
+	)
+	(wire
+		(pts
+			(xy 438.15 104.14) (xy 443.23 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54286938-f94c-4d25-aad6-cd18d6ecd70a")
+	)
+	(wire
+		(pts
+			(xy 255.27 260.35) (xy 264.16 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54518985-d8f1-4246-8906-29e7ea9820d9")
 	)
 	(wire
 		(pts
@@ -9908,6 +10336,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 274.32) (xy 109.22 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "657d5f76-b920-4394-9db8-23837c06e01e")
+	)
+	(wire
+		(pts
 			(xy 375.92 279.4) (xy 375.92 278.13)
 		)
 		(stroke
@@ -9948,13 +10386,23 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 118.11) (xy 246.38 116.84)
+			(xy 246.38 116.84) (xy 246.38 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "670aae3c-c42c-4e31-9287-e4cd2e3df97f")
+	)
+	(wire
+		(pts
+			(xy 264.16 269.24) (xy 266.7 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6715c0ed-898c-4a51-a4ae-9dc92d15749c")
 	)
 	(wire
 		(pts
@@ -10135,6 +10583,16 @@
 			(type default)
 		)
 		(uuid "78da77b6-7fc4-4d13-9425-a432272cea2f")
+	)
+	(wire
+		(pts
+			(xy 438.15 97.79) (xy 438.15 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a27bb3a-28c8-4400-8834-2cec20c13007")
 	)
 	(wire
 		(pts
@@ -10368,6 +10826,16 @@
 	)
 	(wire
 		(pts
+			(xy 393.7 246.38) (xy 400.05 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "898de498-b405-4c2b-9fa1-9bb71d0bdc84")
+	)
+	(wire
+		(pts
 			(xy 375.92 278.13) (xy 387.35 278.13)
 		)
 		(stroke
@@ -10408,7 +10876,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 185.42) (xy 116.84 185.42)
+			(xy 128.27 185.42) (xy 121.92 185.42)
 		)
 		(stroke
 			(width 0)
@@ -10798,13 +11266,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 184.15) (xy 81.28 184.15)
+			(xy 72.39 184.15) (xy 77.47 184.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a64b0551-da53-4bb7-b2dd-7a0e66d8fe16")
+	)
+	(wire
+		(pts
+			(xy 514.35 91.44) (xy 508 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a65022f8-66e5-4c9a-a66b-3c61b00afe85")
 	)
 	(wire
 		(pts
@@ -10825,6 +11303,16 @@
 			(type default)
 		)
 		(uuid "a9426829-3559-4e01-b423-5b99c1e65eb0")
+	)
+	(wire
+		(pts
+			(xy 109.22 295.91) (xy 109.22 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95f9bbe-8603-4152-89a4-d14c52b7f615")
 	)
 	(wire
 		(pts
@@ -11068,13 +11556,13 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 173.99) (xy 50.8 180.34)
+			(xy 246.38 120.65) (xy 246.38 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b7f0414c-1789-4337-a491-6872685665eb")
+		(uuid "b7c2f761-5c62-471b-9b3e-985e2c342fc4")
 	)
 	(wire
 		(pts
@@ -11155,6 +11643,16 @@
 			(type default)
 		)
 		(uuid "bef9cc59-50ec-40d9-8c65-ba24a6a9f636")
+	)
+	(wire
+		(pts
+			(xy 514.35 82.55) (xy 514.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfd39228-be2a-458e-86e0-e707d0546e00")
 	)
 	(wire
 		(pts
@@ -11248,7 +11746,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 125.73) (xy 246.38 124.46)
+			(xy 246.38 129.54) (xy 246.38 128.27)
 		)
 		(stroke
 			(width 0)
@@ -11268,13 +11766,23 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 294.64) (xy 109.22 297.18)
+			(xy 109.22 294.64) (xy 109.22 295.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c5ecdf6f-1b80-4156-9798-a8f5fc31fbed")
+	)
+	(wire
+		(pts
+			(xy 393.7 241.3) (xy 393.7 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6639b54-71f7-4a18-8279-63a22c2db1bf")
 	)
 	(wire
 		(pts
@@ -11328,7 +11836,7 @@
 	)
 	(wire
 		(pts
-			(xy 429.26 104.14) (xy 443.23 104.14)
+			(xy 424.18 104.14) (xy 438.15 104.14)
 		)
 		(stroke
 			(width 0)
@@ -11458,6 +11966,16 @@
 	)
 	(wire
 		(pts
+			(xy 513.08 80.01) (xy 514.35 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d806e51a-7645-4981-868f-b0b2c8d5ad0c")
+	)
+	(wire
+		(pts
 			(xy 278.13 124.46) (xy 292.1 124.46)
 		)
 		(stroke
@@ -11515,6 +12033,16 @@
 			(type default)
 		)
 		(uuid "ded727d2-2abf-45ca-b699-8d3440532ba0")
+	)
+	(wire
+		(pts
+			(xy 514.35 80.01) (xy 514.35 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df078642-427b-483c-97a5-21c537eab58d")
 	)
 	(wire
 		(pts
@@ -11718,6 +12246,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 173.99) (xy 50.8 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef127374-d9fc-41c3-a1f3-9ca6b76a09d4")
+	)
+	(wire
+		(pts
 			(xy 300.99 251.46) (xy 303.53 251.46)
 		)
 		(stroke
@@ -11778,7 +12316,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 246.38) (xy 397.51 246.38)
+			(xy 388.62 246.38) (xy 393.7 246.38)
 		)
 		(stroke
 			(width 0)
@@ -11928,6 +12466,16 @@
 	)
 	(wire
 		(pts
+			(xy 514.35 73.66) (xy 508 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce59ebe-6d2c-46aa-8f3e-158bcb6a3103")
+	)
+	(wire
+		(pts
 			(xy 264.16 260.35) (xy 264.16 256.54)
 		)
 		(stroke
@@ -11987,7 +12535,7 @@
 		(uuid "1b9b1ff9-6920-4f8e-bd83-107d5b47d14c")
 	)
 	(label "TEMP"
-		(at 397.51 246.38 180)
+		(at 400.05 246.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12137,7 +12685,7 @@
 		(uuid "83a1a220-4727-4ef9-aafd-f82bdf72f26c")
 	)
 	(label "VSET"
-		(at 81.28 184.15 180)
+		(at 85.09 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12157,7 +12705,7 @@
 		(uuid "93557e51-04cc-4fe1-82fa-c643e671f627")
 	)
 	(label "ISET"
-		(at 123.19 185.42 180)
+		(at 128.27 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12167,7 +12715,7 @@
 		(uuid "96a7c710-7a7c-4f3d-984b-c6fefa73fea9")
 	)
 	(label "RELAY_GATE"
-		(at 429.26 104.14 0)
+		(at 424.18 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12580,7 +13128,7 @@
 	)
 	(global_label "VOUT"
 		(shape input)
-		(at 514.35 80.01 180)
+		(at 513.08 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12590,7 +13138,7 @@
 		)
 		(uuid "62d29e44-3118-47cb-85e4-41cd668e6988")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 506.6476 80.01 0)
+			(at 505.3776 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13173,6 +13721,84 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 77.47 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08ca28b4-ebac-4191-b7c3-98149bc71fc6")
+		(property "Reference" "TP4"
+			(at 78.74 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VSET"
+			(at 78.74 188.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 82.55 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 77.47 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95a3d4b7-b133-4fe3-8936-45c1c259d144")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -13916,7 +14542,7 @@
 	)
 	(symbol
 		(lib_id "PE_PSU:GND_power")
-		(at 246.38 124.46 0)
+		(at 246.38 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13926,7 +14552,7 @@
 		(dnp no)
 		(uuid "1ef9e273-b916-430b-b694-a9a04a64fd4b")
 		(property "Reference" "#PWR037"
-			(at 246.38 130.81 0)
+			(at 246.38 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13937,7 +14563,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 128.27 0)
+			(at 246.38 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13947,7 +14573,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 124.46 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13958,7 +14584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 124.46 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13969,7 +14595,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 124.46 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14223,6 +14849,84 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 121.92 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ca35e33-a99b-4d4e-bad7-e71dc816d62e")
+		(property "Reference" "TP5"
+			(at 123.19 187.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISET"
+			(at 123.19 190.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 127 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 121.92 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f35b4c4-83ed-4699-9433-e24cbd43cb14")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -14948,6 +15652,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 438.15 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cff2a7f-e903-44eb-b5c4-b8f2e7e6a5d1")
+		(property "Reference" "TP9"
+			(at 439.42 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RELAY_GATE"
+			(at 439.42 98.806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 443.23 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 443.23 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 438.15 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a388f4f-6f2e-4ff9-820b-4979fd914074")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PE_PSU:GND_power")
 		(at 138.43 102.87 0)
 		(unit 1)
@@ -15413,6 +16195,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 41.91 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49429524-b31d-40aa-9eb2-b610e3f7ddc4")
+		(property "Reference" "TP3"
+			(at 43.18 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VREF"
+			(at 46.99 179.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 46.99 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 41.91 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69b678b3-5db7-4eca-a4df-5c3d45412e5b")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PE_PSU:C_Device")
 		(at 486.41 264.16 0)
 		(unit 1)
@@ -15771,6 +16631,84 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint")
+		(at 231.14 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56fa0540-aa04-4c80-91c4-8a1ac7b59829")
+		(property "Reference" "TP1"
+			(at 232.156 117.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VIN"
+			(at 231.648 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 236.22 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 231.14 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29254d1f-079b-4e60-af9d-10b30712d4cd")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -16998,7 +17936,7 @@
 	)
 	(symbol
 		(lib_id "PE_PSU:C_Polarized_Device")
-		(at 246.38 121.92 0)
+		(at 246.38 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17008,7 +17946,7 @@
 		(dnp no)
 		(uuid "6af5a638-7914-4759-9983-e3fc4f321e91")
 		(property "Reference" "C23"
-			(at 248.412 119.888 0)
+			(at 248.412 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17018,7 +17956,7 @@
 			)
 		)
 		(property "Value" "68u"
-			(at 248.412 124.714 0)
+			(at 248.412 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17028,7 +17966,7 @@
 			)
 		)
 		(property "Footprint" "PE_PSU:CP_Radial_D6.3mm_P2.50mm__C23"
-			(at 247.3452 125.73 0)
+			(at 247.3452 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17039,7 +17977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 121.92 0)
+			(at 246.38 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17050,7 +17988,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 246.38 121.92 0)
+			(at 246.38 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17742,6 +18680,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 266.7 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7eb368fa-124f-4fb4-b4ff-cf07656a0a05")
+		(property "Reference" "TP11"
+			(at 268.986 267.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_IMON"
+			(at 268.986 270.256 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D2.5mm"
+			(at 271.78 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3980002e-5eef-4a9d-ae4a-54db01411ba1")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PE_PSU:PWR_FLAG_power")
 		(at 109.22 81.28 0)
 		(unit 1)
@@ -17813,6 +18829,84 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 109.22 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fe40731-87bb-47d0-a41b-08423ab67594")
+		(property "Reference" "TP7"
+			(at 110.49 273.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VREG"
+			(at 110.49 275.336 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 114.3 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 109.22 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b4923a6-0068-4d47-9730-fe84786e2c63")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -20742,6 +21836,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 255.27 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a936e4d9-73ef-4124-a478-d40a2cef729d")
+		(property "Reference" "TP6"
+			(at 255.778 259.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IMON"
+			(at 255.27 261.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 260.35 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 255.27 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ca276e0-f299-43ef-b62a-e4db24a05f41")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PE_PSU:SS34_Diode")
 		(at 163.83 308.61 180)
 		(unit 1)
@@ -21270,6 +22442,84 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 393.7 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac6ea63c-3882-4487-a394-ef108c05359e")
+		(property "Reference" "TP10"
+			(at 394.97 240.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TEMP"
+			(at 394.97 242.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 398.78 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398.78 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 393.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cee5d23d-8d76-41d6-bbef-0a010a266cf0")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -23197,6 +24447,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 109.22 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4afb123-8c67-4905-9acb-2229b75d6e36")
+		(property "Reference" "TP12"
+			(at 110.49 294.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_VREG"
+			(at 110.49 296.926 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D2.5mm"
+			(at 114.3 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 109.22 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4243b266-a504-4304-982a-72c804cf4ad8")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PE_PSU:TVS2200DRV_Power_Protection")
 		(at 102.87 93.98 0)
 		(unit 1)
@@ -23446,6 +24774,162 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint")
+		(at 231.14 128.27 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7689ed1-59a3-4dfb-91c7-4c1abf5a4c71")
+		(property "Reference" "TP2"
+			(at 235.966 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_VIN"
+			(at 240.03 131.572 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 226.06 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 231.14 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d8ba8a3-ac7e-4b35-8bfd-3fc522ef32c6")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 508 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daa7ca45-4835-4769-a01a-29186417e791")
+		(property "Reference" "TP13"
+			(at 502.412 91.948 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_VOUT"
+			(at 502.412 94.234 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D2.5mm"
+			(at 508 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 508 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 508 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f62cc8d-8c07-49a9-ac0d-ea774abd4e0b")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -23706,7 +25190,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e1c4e641-85d8-40ed-8ca7-b4d7054b60a9")
 		(property "Reference" "#PWR055"
 			(at 508 88.9 0)
@@ -23720,7 +25203,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 508 87.63 0)
+			(at 508 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24507,6 +25990,85 @@
 			(project "Practical_Electronics_PSU"
 				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PE_PSU:TestPoint_Small")
+		(at 508 73.66 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eaa305e7-5cc5-4f72-b2a2-04d847392d8b")
+		(property "Reference" "TP8"
+			(at 505.206 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VOUT"
+			(at 506.73 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PE_PSU:TestPoint_Pad_D1.5mm"
+			(at 502.92 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 502.92 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 508 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8985ba09-51f3-4426-b019-40be51e17356")
+		)
+		(instances
+			(project "Practical_Electronics_PSU"
+				(path "/76c84898-2926-46a7-8a55-4f02bd04a345"
+					(reference "TP8")
 					(unit 1)
 				)
 			)

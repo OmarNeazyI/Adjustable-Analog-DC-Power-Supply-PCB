@@ -1,12 +1,14 @@
 (footprint "D_DO-35_SOD27_P7.62mm_Horizontal__D1"
 	(version 20260206)
 	(generator "pcbnew")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 	(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
-	(property "Reference" "REF**"
-		(at -1.8 0 90.0)
+	(property "Reference" "D1"
+		(at -1.8 0 90)
 		(layer "F.SilkS")
+		(uuid "81470f6a-56ab-40fa-9f23-213640901671")
 		(effects
 			(font
 				(size 1 1)
@@ -15,8 +17,9 @@
 		)
 	)
 	(property "Value" "1N4148"
-		(at 3.81 2.12 180.0)
+		(at 3.81 2.12 180)
 		(layer "F.Fab")
+		(uuid "810f4695-a713-42c1-924e-cfc8190e59b7")
 		(effects
 			(font
 				(size 1 1)
@@ -25,9 +28,10 @@
 		)
 	)
 	(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "d275cd2a-2cf2-463f-90c0-31225771fca3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35,9 +39,10 @@
 		)
 	)
 	(property "Description" "100V 0.15A standard switching diode, DO-35"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "9521d811-691d-4c00-a834-d4e6bbf1f57b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,9 +50,10 @@
 		)
 	)
 	(property "KiLib_Generator" "diode/THT"
-		(at 0 0 180.0)
+		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
+		(uuid "b5cc4dc6-f0ae-4c51-be4a-06662fdb888c")
 		(effects
 			(font
 				(size 1 1)
@@ -56,10 +62,11 @@
 		)
 	)
 	(property "Sim.Device" "D"
-		(at 0 0 360.0)
+		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "d28767e6-4399-43de-a0a7-e5e90ebafb19")
 		(effects
 			(font
 				(size 1 1)
@@ -68,10 +75,11 @@
 		)
 	)
 	(property "Sim.Pins" "1=K 2=A"
-		(at 0 0 360.0)
+		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "38dc2921-df55-4c9f-9a92-d2b41f8854d4")
 		(effects
 			(font
 				(size 1 1)
@@ -80,12 +88,8 @@
 		)
 	)
 	(property ki_fp_filters "D*DO?35*")
-	(units
-		(unit
-			(name "A")
-			(pins "1" "2")
-		)
-	)
+	(sheetname "/")
+	(sheetfile "Practical_Electronics_PSU.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -96,15 +100,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 6.58 0)
-		(end 5.93 0)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
+		(uuid "323aeb6b-a848-4a40-968f-1a79514017e3")
 	)
 	(fp_line
 		(start 2.29 -1.12)
@@ -114,6 +110,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "358fd4c9-ff8c-4538-9917-a9b9c63f68c0")
 	)
 	(fp_line
 		(start 2.41 -1.12)
@@ -123,6 +120,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "b8a27f8f-4377-41b4-8874-b150ed3b9c3b")
 	)
 	(fp_line
 		(start 2.53 -1.12)
@@ -132,6 +130,17 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "7eeeb099-8ffd-4cb8-b3c2-c83272b510b4")
+	)
+	(fp_line
+		(start 6.58 0)
+		(end 5.93 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1e90a14e-c527-41b3-88c5-f4daa4062273")
 	)
 	(fp_rect
 		(start 1.69 -1.12)
@@ -142,6 +151,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
+		(uuid "ddac06b5-9301-4375-bc5a-a62299a621be")
 	)
 	(fp_rect
 		(start -1.05 -1.25)
@@ -152,6 +162,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
+		(uuid "932f596d-1a6f-4ec9-a8f0-8674c84ac2f1")
 	)
 	(fp_line
 		(start 0 0)
@@ -161,15 +172,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-	)
-	(fp_line
-		(start 7.62 0)
-		(end 5.81 0)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
+		(uuid "3ac37986-b1bd-4873-9671-c1542e4d6eae")
 	)
 	(fp_line
 		(start 2.31 -1)
@@ -179,6 +182,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "ba9ab295-3a76-4473-bf41-f96495f52f61")
 	)
 	(fp_line
 		(start 2.41 -1)
@@ -188,6 +192,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "678cb8fc-51c5-4722-9e36-b5811977c74f")
 	)
 	(fp_line
 		(start 2.51 -1)
@@ -197,6 +202,17 @@
 			(type solid)
 		)
 		(layer "F.Fab")
+		(uuid "0135f61d-3b9a-41cc-a472-a0b15b47c4c9")
+	)
+	(fp_line
+		(start 7.62 0)
+		(end 5.81 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf07907c-f52b-4082-a60f-6b811d9de8fc")
 	)
 	(fp_rect
 		(start 1.81 -1)
@@ -207,10 +223,23 @@
 		)
 		(fill no)
 		(layer "F.Fab")
+		(uuid "e74b0fbb-1df3-4b0f-9ca3-a73daaff8c3e")
 	)
 	(fp_text user "K"
-		(at -0.19 -2 270.0)
+		(at -0.19 -2 270)
 		(layer "F.SilkS")
+		(uuid "4dd636ab-f8fa-4aa7-9858-3f7319a5948f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "K"
+		(at 0 -1.8 180)
+		(layer "F.Fab")
+		(uuid "7c820094-1172-4059-827a-3d985dcb2876")
 		(effects
 			(font
 				(size 1 1)
@@ -219,8 +248,9 @@
 		)
 	)
 	(fp_text user "${REFERENCE}"
-		(at 4.11 0 180.0)
+		(at 4.11 0 180)
 		(layer "F.Fab")
+		(uuid "1863c953-9e83-431d-9a82-69ae090946f7")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -228,30 +258,22 @@
 			)
 		)
 	)
-	(fp_text user "K"
-		(at 0 -1.8 180.0)
-		(layer "F.Fab")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(pad "1" thru_hole roundrect
-		(at 0 0 360.0)
+		(at 0 0)
 		(size 1.6 1.6)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15625)
+		(uuid "d8fd1952-d9fa-4021-94bc-e06ca2a3bce3")
 	)
 	(pad "2" thru_hole circle
-		(at 7.62 0 360.0)
+		(at 7.62 0)
 		(size 1.6 1.6)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(uuid "4446d831-55f9-44a5-a987-980e5f44759d")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
