@@ -1,30 +1,30 @@
-# Final ordered rev2 PCB design
+# Final ordered PCB
 
-I designed a 114.6 × 80 mm, two-layer board to combine the USB-C PD input, analog regulator, current sensing, protection logic and output relay. I ordered this Draft 2 rev2 bare board from AISLER. The board uses nominal 1.6 mm thickness and 35 µm copper.
+I designed a 114.6 × 80 mm, two-layer board to combine the USB-C PD input, analog regulator, current sensing, protection logic and output relay. I ordered the final bare board from AISLER. The board uses nominal 1.6 mm thickness and 35 µm copper.
 
-<p align="center"><strong>Final rev2 PCB layout</strong></p>
+<p align="center"><strong>Final ordered PCB layout</strong></p>
 
 <p align="center">
-  <img src="figures/pcb-layout.png" alt="Final rev2 analog power supply PCB layout" width="760">
+  <a href="figures/final-ordered-pcb-layout.webp"><img src="figures/final-ordered-pcb-layout.webp" alt="Final ordered PCB layout with routing and labeled test pads" width="760"></a>
 </p>
 
 The final top silkscreen includes the Minion artwork and labels for the 13 test pads. The [schematic test-point table](../02_schematic-design/README.md#pcb-test-points) maps each PCB label to its reference.
 
 [Complete KiCad project](kicad-files/) · [Final schematic](../02_schematic-design/README.md) · [Final fabrication files and parts list](../05_pcb-hardware/Fabrication%20Files/README.md)
 
-<h2 align="center">3D views of the ordered rev2 bare PCB</h2>
+<h2 align="center">KiCad 3D views of the final ordered PCB</h2>
 
 <p align="center">
-  <a href="figures/pcb-3d-angled.png"><img src="figures/pcb-3d-angled.png" alt="Angled KiCad render of the ordered rev2 bare PCB" width="760"></a>
+  <a href="figures/final-ordered-pcb-angled.webp"><img src="figures/final-ordered-pcb-angled.webp" alt="Angled KiCad 3D view of the final ordered PCB" width="760"></a>
 </p>
 
-<p align="center"><strong>Top view of the ordered rev2 bare PCB</strong></p>
+<p align="center"><strong>Top view of the final ordered PCB</strong></p>
 
 <p align="center">
-  <a href="figures/pcb-3d-top.png"><img src="figures/pcb-3d-top.png" alt="Top KiCad render of the ordered rev2 bare PCB" width="760"></a>
+  <a href="figures/final-ordered-pcb-top.webp"><img src="figures/final-ordered-pcb-top.webp" alt="Top KiCad 3D view of the final ordered PCB" width="760"></a>
 </p>
 
-<p align="center"><em>The KiCad renders show the footprints, labeled test pads and top silkscreen on the bare board submitted for fabrication.</em></p>
+<p align="center"><em>KiCad previews of the ordered layout with the available component models.</em></p>
 
 ## Placement and the power path
 

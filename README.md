@@ -4,7 +4,7 @@ I designed an adjustable analog linear power supply for Practical Electronics at
 
 The supply combines adjustable voltage regulation, adjustable current limiting, a transistor pass stage and relay-controlled output isolation. The main circuit uses USB-C Power Delivery for its input and includes temperature monitoring and supply supervision.
 
-**Final board status:** I ordered the Draft 2 rev2 bare PCB from AISLER. The [matching schematic](02_schematic-design/README.md), [PCB layout](04_pcb-design/README.md), and [fabrication files and final parts list](05_pcb-hardware/Fabrication%20Files/README.md) document that order. Assembly and bench testing are pending.
+I ordered the final bare PCB from AISLER. The [matching schematic](02_schematic-design/README.md), [PCB layout](04_pcb-design/README.md), and [fabrication files and final parts list](05_pcb-hardware/Fabrication%20Files/README.md) document the order. Assembly and bench testing are pending.
 
 ## Technical specifications
 
@@ -21,7 +21,41 @@ The supply combines adjustable voltage regulation, adjustable current limiting, 
 | PCB | Two layers, 114.6 × 80 mm |
 | Development tools | LTspice, KiCad, bench power supply and multimeter |
 
-## Project overview
+## Final ordered PCB
+
+<h3 align="center">Schematic for the final ordered PCB</h3>
+
+<p align="center">
+  <a href="02_schematic-design/figures/final-ordered-schematic.png"><img src="02_schematic-design/figures/final-ordered-schematic.png" alt="Final schematic with test points TP1 through TP13" width="760"></a>
+</p>
+
+<p align="center"><em>The final schematic combines the USB-C PD input, analog regulator and protection circuits with TP1 through TP13 for bench measurements.</em></p>
+
+<p align="center"><a href="02_schematic-design/kicad-files/Practical_Electronics_OrderedBarePCB.pdf">Download the final schematic PDF</a></p>
+
+<h3 align="center">Final ordered PCB layout</h3>
+
+<p align="center">
+  <a href="04_pcb-design/figures/final-ordered-pcb-layout.webp"><img src="04_pcb-design/figures/final-ordered-pcb-layout.webp" alt="Final ordered PCB layout with routing and labeled test pads" width="760"></a>
+</p>
+
+<p align="center"><em>The ordered board includes 13 labeled test pads, the Minion on the top silkscreen and accessible connections for the controls, sensor and output.</em></p>
+
+<h3 align="center">KiCad 3D views of the final ordered PCB</h3>
+
+<p align="center">
+  <a href="04_pcb-design/figures/final-ordered-pcb-angled.webp"><img src="04_pcb-design/figures/final-ordered-pcb-angled.webp" alt="Angled KiCad 3D view of the final ordered PCB" width="760"></a>
+</p>
+
+<p align="center"><strong>Top view of the final ordered PCB</strong></p>
+
+<p align="center">
+  <a href="04_pcb-design/figures/final-ordered-pcb-top.webp"><img src="04_pcb-design/figures/final-ordered-pcb-top.webp" alt="Top KiCad 3D view of the final ordered PCB" width="760"></a>
+</p>
+
+<p align="center"><em>KiCad previews of the ordered layout with the available component models.</em></p>
+
+## Development history
 
 <h3 align="center">Prototype circuit in LTspice</h3>
 
@@ -47,38 +81,6 @@ The supply combines adjustable voltage regulation, adjustable current limiting, 
 
 <p align="center"><em>I developed the main regulator through block-by-block simulation, then examined load changes, current clamping, startup connection and temperature-dependent response.</em></p>
 
-<h3 align="center">Final schematic for the ordered rev2 PCB</h3>
-
-<p align="center">
-  <img src="02_schematic-design/figures/main-schematic.png" alt="Main KiCad schematic organized into functional blocks" width="760">
-</p>
-
-<p align="center"><em>The final schematic combines the USB-C PD input, analog regulator and protection circuits with TP1 through TP13 for bench measurements.</em></p>
-
-<p align="center"><a href="02_schematic-design/kicad-files/PE_19_AnalogPSU_Draft2_Schematic.pdf">Download the schematic PDF</a></p>
-
-<h3 align="center">Final ordered rev2 PCB layout</h3>
-
-<p align="center">
-  <img src="04_pcb-design/figures/pcb-layout.png" alt="Two-layer analog power supply PCB layout" width="760">
-</p>
-
-<p align="center"><em>The ordered board includes 13 labeled test pads, the Minion on the top silkscreen and accessible connections for the controls, sensor and output.</em></p>
-
-<h3 align="center">3D views of the ordered rev2 bare PCB</h3>
-
-<p align="center">
-  <a href="04_pcb-design/figures/pcb-3d-angled.png"><img src="04_pcb-design/figures/pcb-3d-angled.png" alt="Angled KiCad render of the ordered rev2 bare PCB" width="760"></a>
-</p>
-
-<p align="center"><strong>Top view of the ordered rev2 bare PCB</strong></p>
-
-<p align="center">
-  <a href="04_pcb-design/figures/pcb-3d-top.png"><img src="04_pcb-design/figures/pcb-3d-top.png" alt="Top KiCad render of the ordered rev2 bare PCB" width="760"></a>
-</p>
-
-<p align="center"><em>KiCad renders of the board submitted for fabrication, showing its footprints, test pads and silkscreen.</em></p>
-
 ## Detailed documentation
 
 | Chapter | Contents |
@@ -86,7 +88,7 @@ The supply combines adjustable voltage regulation, adjustable current limiting, 
 | [LTspice development](01_ltspice-development/README.md) | Reference bring-up, voltage/current loops, debugging comparisons, startup and thermal control |
 | [Schematic design](02_schematic-design/README.md) | Final schematic PDF, editable project and test-point map |
 | [Breadboard prototype](03_breadboard-prototype/README.md) | Specifications, BOM, build progression, measurements and prototype simulations |
-| [PCB design](04_pcb-design/README.md) | Ordered rev2 KiCad project, layout and 3D views |
+| [PCB design](04_pcb-design/README.md) | Final ordered PCB project, layout and 3D views |
 | [PCB hardware](05_pcb-hardware/README.md) | Submitted Gerbers and drill files, final BOM and build status |
 | [Datasheets](datasheets/README.md) | Prototype and main-circuit component references |
 
@@ -96,7 +98,7 @@ I will assemble the board after it arrives and add photos and measurements to [P
 
 ## Final parts list
 
-The [final rev2 BOM and supplier sheets](05_pcb-hardware/Fabrication%20Files/README.md) cover one build, including the board components and off-board controls.
+The [final BOM and supplier sheets](05_pcb-hardware/Fabrication%20Files/README.md) cover one build, including the board components and off-board controls.
 
 The [provisional design BOM](02_schematic-design/BOM_provisional.csv) records the earlier part selections.
 

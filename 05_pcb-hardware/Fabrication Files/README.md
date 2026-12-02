@@ -1,6 +1,6 @@
-# PCB fabrication and parts list (rev2)
+# Final ordered PCB fabrication and parts list
 
-The [Gerbers and drill files](FinalPCB_Gerbers/) are the rev2 manufacturing files submitted to AISLER.
+The [Gerbers and drill files](FinalPCB_Gerbers/) are the manufacturing files submitted to AISLER for the final ordered PCB.
 
 ## Parts list (BOM)
 

@@ -1,16 +1,16 @@
-# Final schematic for the ordered rev2 PCB
+# Schematic for the final ordered PCB
 
 I transferred the regulator development into a complete KiCad schematic, adding the USB-C PD input, supply supervision, temperature control and relay output stage. The drawing is organized by function so the power path and control signals can be followed separately.
 
-The ordered AISLER board is PCB rev2. Its matching schematic carries the title-block revision `4 - AISLER / RN1`.
+This schematic matches the final board ordered from AISLER.
 
 <p align="center"><strong>Final KiCad schematic with TP1 through TP13</strong></p>
 
 <p align="center">
-  <img src="figures/main-schematic.png" alt="KiCad power supply schematic with functional blocks" width="760">
+  <a href="figures/final-ordered-schematic.png"><img src="figures/final-ordered-schematic.png" alt="Final schematic with test points TP1 through TP13" width="760"></a>
 </p>
 
-<p align="center"><a href="kicad-files/PE_19_AnalogPSU_Draft2_Schematic.pdf">Download the final schematic PDF</a></p>
+<p align="center"><a href="kicad-files/Practical_Electronics_OrderedBarePCB.pdf">Download the final schematic PDF</a></p>
 
 [KiCad schematic and local libraries](kicad-files/) · [Final parts list](../05_pcb-hardware/Fabrication%20Files/README.md) · [Main-circuit datasheets](../datasheets/main-circuit/README.md)
 
@@ -65,7 +65,7 @@ Keeping feedback on VREG lets the regulator operate while the relay disconnects 
 
 ## PCB test points
 
-The final schematic shows the 13 test pads on the [rev2 PCB layout](../04_pcb-design/README.md).
+The final schematic shows the 13 test pads on the [final ordered PCB layout](../04_pcb-design/README.md).
 
 | Pad | Signal |
 |---|---|
